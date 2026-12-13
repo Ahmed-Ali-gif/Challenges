@@ -1,5 +1,5 @@
 public class Challenges1_GradingSystem{
-    public static static main(String[] args){
-        
+    public static void main(String[] args){
+
     }
 }
