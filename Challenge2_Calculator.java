@@ -6,22 +6,28 @@ public class Challenge2_Calculator {
         int numOne = scanner.nextInt();
         int numTwo = scanner.nextInt();
         System.out.printf("Number one: %d",numOne);
+        System.out.println("");
         System.out.printf("Number two: %d",numTwo);
-        System.out.printf("Option1: Addition, Option2: Subtract, Option3: Multiply, Option4: Division");
+        System.out.println();
+        System.out.println("Option1: Addition, Option2: Subtract, Option3: Multiply, Option4: Division");
         System.out.println("Enter the one option in numbers");
         int option = scanner.nextInt();
         switch(option){
             case 1:
-                 System.out.println(numOne + numTwo);
+                int addNum = numOne + numTwo;
+                 System.out.printf("Addition Numbers: %d",addNum);
             break;
             case 2:
-                 System.out.println(numOne - numTwo);
+                int subNum = numOne - numTwo;
+                 System.out.printf("Subtraction of Numbers: %d",subNum);
             break;
             case 3:
-                 System.out.println(numOne * numTwo);
+                int mulNum = numOne * numTwo;
+                 System.out.printf("Multiplication of Numbers: %d",mulNum);
             break;
             case 4:
-                 System.out.println(numOne / numTwo);
+                int divNum = numOne / numTwo;
+                 System.out.printf("Division of Numbers: %d",divNum);
             break;
         }
 
