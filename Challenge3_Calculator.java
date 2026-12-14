@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Challenge2_Calculator {
+public class Challenge3_Calculator {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Enter the given numbers");
