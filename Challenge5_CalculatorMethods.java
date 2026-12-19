@@ -3,7 +3,10 @@ public class Challenge5_CalculatorMethods {
     public static int add(int a, int b){
         return a + b;
     }
-    
+    // Sub
+    public static int sub(int a, int b){
+        return a - b;
+    }
     
     public static void main(String [] args){
 
